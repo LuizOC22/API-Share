@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "SmsSender.Controllers.SmsReceiver.Controllers.SmsController",
+    "Method": "ReceberSms",
+    "RelativePath": "api/Sms",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sms",
+        "Type": "SmsSender.Controllers.SmsReceiver.Controllers.SmsController\u002BSmsRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
